@@ -1,0 +1,4 @@
+source_cache/
+level*/
+build_report.json
+*.tmp
