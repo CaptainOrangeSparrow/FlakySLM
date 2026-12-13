@@ -113,3 +113,6 @@ This directory contains the Python script to generate the expanded dataset for l
 
 ## /TACC
 This directory contains the steps to submit your slurm job to TACC. Make sure the `train_and_export.py` is uploaded to TACC. You will also need to setup your Conda environment on TACC and follow working directory protocols to avoid risking loss of data. See this website for getting started (https://docs.tacc.utexas.edu/hpc/lonestar6/).
+
+## /local-inference
+This directory contains the steps and Python script to inference your fine-tuned GGUF models locally on your GPU. Then run the script `plot_flakyslm_paper_figures.py` to generate PNG and SVG figures of results.
