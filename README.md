@@ -111,3 +111,5 @@ It has project-disjoint split into a train (70%), validation (15%), and test spl
 ## /expanded_context_dataset
 This directory contains the Python script to generate the expanded dataset for level2 and level4. Remember, the original base dataset is created in empirical_test_dataset
 
+## /TACC
+This directory contains the steps to submit your slurm job to TACC. Make sure the `train_and_export.py` is uploaded to TACC. You will also need to setup your Conda environment on TACC and follow working directory protocols to avoid risking loss of data. See this website for getting started (https://docs.tacc.utexas.edu/hpc/lonestar6/).
