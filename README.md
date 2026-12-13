@@ -65,7 +65,7 @@ Each line represents an independent JSON object structured as follows:
 }
 ```
 # Working on TACC (Helpful Hints)
-ssh <your TACC_username>@ls6.tacc.utexas.edu
+ssh [your TACC_username]@ls6.tacc.utexas.edu
 
 While in TACC, always use the $WORK directory! To change the directory to $WORK use the cdw command.
 
