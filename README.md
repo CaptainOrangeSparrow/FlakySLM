@@ -108,8 +108,6 @@ It has project-disjoint split into a train (70%), validation (15%), and test spl
 
 (`dataset_test.jsonl`) used to benchmark SLM performance.
 
-#test
+## /expanded_context_dataset
+This directory contains the Python script to generate the expanded dataset for level2 and level4. Remember, the original base dataset is created in empirical_test_dataset
 
-#testagain
-
-#test
