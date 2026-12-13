@@ -33,7 +33,8 @@ done
 
 After running the inference on your local RTX 5070Ti, you should get a folder `final_runs` containing `run_<model-name>-<level>-ft_finetuned_binary_llamacpp_<timestamp>`. Pass this file path to `plot_flakyslm_paper_figures.py'.
 
-Generate your figures using `plot_flakyslm_paper_figures.py'
+Generate your figures using `plot_flakyslm_paper_figures.py` .
+
 ```python
 python plot_flakyslm_paper_figures.py --input_dir /Users/user/.../.../final_runs --output_dir <specify an output directory>
 ```
