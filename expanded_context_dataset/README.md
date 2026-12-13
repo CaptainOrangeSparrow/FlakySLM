@@ -3,6 +3,8 @@
 ## This script expands an existing dataset of isolated Python test functions by fetching their full original source files from GitHub, masking potential label-leaking hints, and appending surrounding code context to each prompt.
 Run build_context_datasets.py to create the expanded context dataset for level2 and level4.
 
+NOTE: Dataset .jsonl files can be large so they are not uploaded to Github. Re-create them by following these steps below.
+
 ## Overview
 
 * **Source Retrieval & Caching:** Downloads original test files from GitHub using repository URLs, commit SHAs, and file paths stored in the dataset metadata. Files are cached locally in `source_cache/` to support offline reruns and avoid redundant network requests.
