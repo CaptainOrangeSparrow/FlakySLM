@@ -1,7 +1,7 @@
 # Local Model Inference
 Once your models have finished fine-tuning on TACC, make sure you download their new .GGUF files and store them locally.
 
-Run this locally in Windows WSL command line to inference each model on RTX 5070ti
+Run this locally in Windows WSL command line to inference each model on RTX 5070ti. Ensure you have setup and activated the necessary Conda environment as well.
 ```bash
 MODELS=(qwen2.5-7b llama3.1-8b mistral-7b)
 LEVELS=(level2 level4)
