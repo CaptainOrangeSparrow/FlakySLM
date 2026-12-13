@@ -64,7 +64,39 @@ Each line represents an independent JSON object structured as follows:
   ]
 }
 ```
+# Working on TACC (Helpful Hints)
+ssh <your TACC_username>@ls6.tacc.utexas.edu
 
+While in TACC, always use the $WORK directory! To change the directory to $WORK use the cdw command.
+
+```bash
+# create venv in some directory
+python3 -m venv $WORK/my_env
+
+# activate your environment in the WORK directory
+source $WORK/my_env/bin/activate
+
+# show what environment modules, similar to what packages are installed in env
+module list
+
+# queries Slurm's accounting database to display the Quality of Service (QOS) policies and resource limits configured on the cluster
+sacctmgr show qos format=Name%20,MaxWall,MaxJobsPU,MaxSubmitPU
+
+# Save our miniconda env to tar file
+tar --checkpoint=2000 --checkpoint-action=dot -czf $WORK/flaky_llm/miniforge3_backup.tar.gz -C $SCRATCH miniforge3
+
+# show files in list format and human readable
+ ls -lh
+
+# file name and the destination directory
+mv filename.txt target_directory/
+
+# submit it to the TACC queue 
+sbatch test_job.slurm
+
+# Check if your job is queued (PD) or running (R)
+squeue -u $USER
+```
 
 ## /empirical_test_dataset
 This directory contains the updated dataset for FlakySLM. It is composed of the Python flaky tests from "An Empirical Study of Flaky Tests in Python".
